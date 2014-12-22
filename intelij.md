@@ -34,4 +34,5 @@
 * `Ctrl-Space` invoke auto-complete
 * `Ctrl-Shift P` show type of highlighted expression
 * `Ctrl-J` show API docs for selected Type
-* `Ctrl-Ctrl <up,down>` enter multiple cursor mode 
+* `Ctrl-Ctrl <up,down>` enter multiple cursor mode
+* `Cmd <hover>` will produce hyperlink to source code, definition of Class, package, etc.
