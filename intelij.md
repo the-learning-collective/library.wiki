@@ -3,6 +3,7 @@
 # TOC
 * [Docs](#docs)
 * [Configuration](#config)
+* [Project Set-up](#project)
 * [Keyboard Shortcuts](#shortcuts)
 
 <a name ="docs">
@@ -10,14 +11,15 @@
 
 * Basics
   * [Full InteliJ Docs](https://www.jetbrains.com/idea/webhelp10.5/intellij-idea.html)
-  * [Getting Started](https://www.jetbrains.com/idea/webhelp10.5/getting-started-with-intellij-idea.html)
+  * [Quick Start Guide](http://confluence.jetbrains.com/display/IntelliJIDEA/Quick+Start)
+  (https://www.jetbrains.com/idea/webhelp10.5/getting-started-with-intellij-idea.html)
   * [Basic Keyboard Shortcuts](https://www.jetbrains.com/idea/webhelp10.5/keyboard-shortcuts-you-cannot-miss.html)
   * [Full Keyboard Shortcuts Reference](https://www.jetbrains.com/idea/webhelp10.5/keyboard-shortcuts-and-mouse-reference.html)
 
 * Scala
-  * [Tutorial on Programming in Scala in InteliJ](https://confluence.jetbrains.com/display/IntelliJIDEA/Android+Development)
+  * [Tutorial on Programming in Scala in InteliJ](https://confluence.jetbrains.com/display/IntelliJIDEA/Scala+Development)
 
-* Android 
+* Android
   * [Tutorial on Programming for Android in InteliJ](https://confluence.jetbrains.com/display/IntelliJIDEA/Android+Development)
   * [Reference for Programming for Android in InteliJ](https://www.jetbrains.com/idea/webhelp10.5/android.html)
 
@@ -26,13 +28,90 @@
 * Install these plugins:
   * Scala
   * SBT
-* Select JDK and Scala SDK in your project
-* ... and more!
+  * (access plugins library via `Preferences/Settings/Plugins`)
+* And more...
 
-<a name="shortcuts">
+<a name="project">
+## Project setup
+
+Below getting started steps are culled from [this tutorial](https://class.coursera.org/progfun-004/wiki/IntelliJ_IDEA) and [this video](https://class.coursera.org/progfun-004/lecture/129) from the [Functional Programming in Scala Coursera](https://class.coursera.org/progfun-004)
+
+An example project that resulted from my implementing the below steps can be found in [here on the TLC Github](https://github.com/the-learning-collective/library/tree/master/intelij_example_setup)
+
+### Create project (File/New Project)
+
+* Click `File/New Project` from menu
+* Select `Scala` from left pane, `SBT` in main pane, click `Next`
+* name project, select location, set JDK version (if not pre-filled), click `Finish`
+
+### Create a class to export in a package
+
+* in the lefthand pane (`Project`), navigate to the `src/main/scala` folder and select it
+* create new package by:
+  * either clicking `Ctrl-N` or right-clicking then mousing over `New` in the contextual menu, then:
+  * selecting `New Package`
+  * name it something descriptive (`main` or `example`)
+
+### Create a package with some classes in it
+* right click-on package you just created
+* select `New/Scala Class` from contextual menu
+* name the class with the same name as the file its in
+* give the class some methods (for example Talker.sayHello)
+  * eg: file named `Talker.scala` with class `Talker` and method `sayHello`
+
+### Run from a main loop object
+
+* right click on package (or use `Ctrl-N`) create Scala class
+* change the class declaration to an object declaration
+* add `extends App` to class declaration (ie: `object Main extends App {`
+* add some code you want to execute to the body of the object (ie: `import example.Talker; val talker = new Talker; talker.sayHello`)
+* assuming main loop object is named `Main`, run the main loop by either:
+  * right clicking anywhere in the window of the main loop declaration and selecting `run Main` from the contextual menu
+  * selecting `Main` from the dropdown in the upper right-hand corner, then clicking the play-shaped `run` button next to the dropdown
+  * clicking `Shift-Fn-F10`
+
+### Run from a test suite
+
+* add test suite dependency to `build.sbt` file
+  * eg: in bottom line, insert: `libraryDependencies += "org.scalatest" % "scalatest_2.11" % "2.2.1" % "test"`
+  * this will prompt you to re-import the project
+  * after you do: you should be able to click on `External Libraries` in the left-hand pane and see the test libraries
+* create new test placing cursor in class you wish to test then either:
+  * pressing `Cmd-Shift-T`
+  * selecting `Navigate/Test` from the menu
+* name the test
+* select the testing library you want to use
+  * default is `ScalaTest`, others might have more fluent syntax
+  * optionally: select a method you want a test generated for
+* run the test by either:
+  * pressing `Ctrl-Shift-Fn-F10`
+  * right-clicking anywhere in file and selecting `run <test class name>` from contextual menu
+
+### Run by sending snippet to the console
+
+* start up a Scala console with `Cmd-Shift-D`
+* select a snippet you'd like to run
+* right-click and select `send to Scala Console` from contextual menu
+* if more code is required to invoke your snippet, enter it
+* click `Cmd-Enter` to run your code and see a return value printed to the screen
+* (unlike in scala REPL from the command line, `Enter` won't trigger evaluation, you have to hit `Cmd-Enter` to do that)
+
+### Run by composing in a worksheet
+
+* select the location in the right-hand nav pane where you'd like to worksheet to live
+* use `Ctrl-N` to bring up a generation menu, select "Scala Worksheet" from dropdown
+* enter in code you'd like to evaluate in the file that is created
+* as you type, every line that can be evaluated will be evaluated in another pane on the right-hand side of the screen
+
+
+
+
 ## Keyboard Shortcuts
 * `Ctrl-Space` invoke auto-complete
 * `Ctrl-Shift P` show type of highlighted expression
 * `Ctrl-J` show API docs for selected Type
 * `Ctrl-Ctrl <up,down>` enter multiple cursor mode
 * `Cmd <hover>` will produce hyperlink to source code, definition of Class, package, etc.
+* `Shift-Cmd-T` create new test
+* `Shift-Fn-F10` run executable object
+* `Shift-Cmd-Fn-F9` compile current file
