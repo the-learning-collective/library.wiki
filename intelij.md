@@ -25,10 +25,10 @@
 
 <a name="config">
 ## Config
-* Install these plugins:
+* Install these plugins from the Configure->Plugins dropdown on the IntelliJ welcome screen. You'll need to browse non-bundled repositories to find them:
   * Scala
   * SBT
-* And more...
+* Restart IntelliJ when prompted.
 
 <a name="project">
 ## Project setup
