@@ -1,4 +1,4 @@
-# Getting Started with InteliJ
+# Getting Started with IntelliJ
 
 # TOC
 * [Docs](#docs)
@@ -10,18 +10,18 @@
 ## Docs
 
 * Basics
-  * [Full InteliJ Docs](https://www.jetbrains.com/idea/webhelp10.5/intellij-idea.html)
+  * [Full IntelliJ Docs](https://www.jetbrains.com/idea/webhelp10.5/intellij-idea.html)
   * [Quick Start Guide](http://confluence.jetbrains.com/display/IntelliJIDEA/Quick+Start)
   (https://www.jetbrains.com/idea/webhelp10.5/getting-started-with-intellij-idea.html)
   * [Basic Keyboard Shortcuts](https://www.jetbrains.com/idea/webhelp10.5/keyboard-shortcuts-you-cannot-miss.html)
   * [Full Keyboard Shortcuts Reference](https://www.jetbrains.com/idea/webhelp10.5/keyboard-shortcuts-and-mouse-reference.html)
 
 * Scala
-  * [Tutorial on Programming in Scala in InteliJ](https://confluence.jetbrains.com/display/IntelliJIDEA/Scala+Development)
+  * [Tutorial on Programming in Scala in IntelliJ](https://confluence.jetbrains.com/display/IntelliJIDEA/Scala+Development)
 
 * Android
-  * [Tutorial on Programming for Android in InteliJ](https://confluence.jetbrains.com/display/IntelliJIDEA/Android+Development)
-  * [Reference for Programming for Android in InteliJ](https://www.jetbrains.com/idea/webhelp10.5/android.html)
+  * [Tutorial on Programming for Android in IntelliJ](https://confluence.jetbrains.com/display/IntelliJIDEA/Android+Development)
+  * [Reference for Programming for Android in IntelliJ](https://www.jetbrains.com/idea/webhelp10.5/android.html)
 
 <a name="config">
 ## Config
