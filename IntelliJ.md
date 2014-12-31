@@ -1,4 +1,4 @@
-# Getting Started with IntelliJ
+n# Getting Started with IntelliJ
 
 # TOC
 * [Docs](#docs)
@@ -102,15 +102,52 @@ An example project that resulted from my implementing the below steps can be fou
 * enter in code you'd like to evaluate in the file that is created
 * as you type, every line that can be evaluated will be evaluated in another pane on the right-hand side of the screen
 
-
-
-
 ## Keyboard Shortcuts
-* `Ctrl-Space` invoke auto-complete
+
+### refactoring
+
+* renaming stuff
+  * `Alt-F7` rename
+  * `Shift-F6` rename everywhere
+
+* extracting stuff
+  * extract variable `Ctrl-Cmd-V`
+  * extract field
+  * extract param
+
+### editing & manipulation
+
+* selection
+  * `Cmd-D` duplicate selection
+  * `Cmd-Alt-Shift-J` select all occurences (& create multiple cursors)
+  * `Ctrl-Ctrl <up,down>` enter multiple cursor mode
+  * `Cmd-Alt-I` auto-correct indentation of selection
+  * `Cmd-W` expand selection by 1 tree syntax pair
+  * `Shift-Ctrl-W` shrink selection by 1 tree synatax pair
+
+* find & replace
+  * find in path `Shift-Cmd-F`
+  * replace in path `Shift-Cmd-R`
+
+* `Cmd-Y` kill line
+
+* move stuff up/down
+  * `Cmd-Shift-Up/Down` move selection up
+
+### tell me stuff you know intellijent jay!
+
 * `Ctrl-Shift P` show type of highlighted expression
 * `Ctrl-J` show API docs for selected Type
-* `Ctrl-Ctrl <up,down>` enter multiple cursor mode
 * `Cmd <hover>` will produce hyperlink to source code, definition of Class, package, etc.
+* `Ctrl-Space` invoke auto-complete
+
+### running stuff
+
 * `Shift-Cmd-T` create new test
 * `Shift-Fn-F10` run executable object
-* `Shift-Cmd-Fn-F9` compile current file
+* `Shift-Cmd-Fn-F9` compile current file### testing
+* use specs2 library
+
+## project structure
+* menu: `File/Project Structure`
+  * this is just a view on your .sbt file. don't edit it because those changes won't stick!
