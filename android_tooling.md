@@ -2,6 +2,7 @@
 
 ## TOC
 * [Scaloid](#scaloid)
+  * [Notes on Scaloid install](#scaloid_install)
 * [IDE & Build Tool](#ide)
 * [Android Tooling](#tooling)
 
@@ -20,6 +21,7 @@ It seems like the best platform to build object-functional programs on Android i
   * [hello world using gradle](https://github.com/pocorall/hello-scaloid-gradle)
   * [collection of demo projects](https://github.com/pocorall/scaloid-apidemos)
 
+<a name="scaloid_install">
 ### notes on scaloid install
 
 #### command given on github to update android SDK is incomplete
