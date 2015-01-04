@@ -15,6 +15,9 @@ Books, articles, etc. that help us with the learnzzz...
   * [streams workshop](https://github.com/substack/stream-adventure)
   * [promises workshop](https://github.com/stevekane/promise-it-wont-hurt)
   * [async workshop](https://github.com/bulkan/async-you)
+* [node.js](http://nodejs.org/api/)
+  * [Node Jitsu](http://docs.nodejitsu.com/)
+  * [Stream Handbook](https://github.com/substack/stream-handbook)
 
 ## Functional Programming
 * [Functional Programming in Javascript](http://it-ebooks.info/book/2573/)
