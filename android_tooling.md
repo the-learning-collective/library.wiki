@@ -20,8 +20,46 @@ It seems like the best platform to build object-functional programs on Android i
   * [hello world using gradle](https://github.com/pocorall/hello-scaloid-gradle)
   * [collection of demo projects](https://github.com/pocorall/scaloid-apidemos)
 
+### notes on scaloid install
+
+#### command given on github to update android SDK is incomplete
+  * needs target
+  * run `android list targets` first
+  * choose an id (one corresponding to API v 21) -- for me it's 1
+  * run `android update project -p . -t 1` (or replace 1 with id like `android-21`
+
+#### steps to edit Run/Debug config don't happen automatically
+* to do it manually:
+  * select `Run/Edit Configuration` from Menu
+  * select `Android Application` from lefthand pane
+  * look for tab that says `before Launch`
+    * delete `run Make`
+    * click plus button
+    * select `SBT` from dropdown
+    * paste `android:package-debug` into text field
+
+#### config and compile errors:
+* on Project Import, following dependency warnings were triggered:
+```
+[warn] There may be incompatibilities among your library dependencies.
+[warn] Here are some of the libraries that were evicted:
+[warn] 	* net.sf.proguard:proguard-base:4.11 -> 5.0
+[warn] Run 'evicted' to see detailed eviction warnings
+```
+* compiling fails with errors:
+  * first:
+  ```
+  Error:scalac: error while loading Object, Missing dependency 'object scala in compiler mirror', required by /Users/aguestuser/Library/Android/sdk/platforms/android-21/android.jar(java/lang/Object.class)
+  ```
+  * second:
+  ```
+  Error:scalac: Error: object scala in compiler mirror not found.
+  scala.reflect.internal.MissingRequirementError: object scala in compiler mirror not found.
+  at scala.reflect.internal.MissingRequirementError$.signal(MissingRequirementError.scala:17)
+  ```
+
 * guides & tutorials
-  * scaloid-specific
+  * scalon id-specific
     * [jpres38 tutorial](https://github.com/JPrez38/Scala-Android-Tutorial)
     * [gaston hillar tutorial -- part 1](http://www.drdobbs.com/mobile/developing-android-apps-with-scala-and-s/240161584
     )
@@ -29,9 +67,9 @@ It seems like the best platform to build object-functional programs on Android i
   * scala & android in general (good tooling walk-through):
     * [cake solutions tutorial](http://www.cakesolutions.net/teamblogs/scala-and-android)
     * NOTE: not specifically about scaloid: about scala on android in general
-  
+
 <a name="ide">
-### IDE & Build tool 
+### IDE & Build tool
 
 At the moment, it's sort of a toss-up between:
 
@@ -88,9 +126,9 @@ A couple decent walkthroughs of setting up the design environment:
 * from Android Suite install:
   * default install location:
   `~/Library/Android/skd`
-  
+
 * after install, set path files in `~/.bashrc` as follows:
-  
+
   ```
   export ANDROID_HOME="/Users/aguest/Library/Android/sdk"
   export PATH=${PATH}:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools
@@ -104,7 +142,7 @@ A couple decent walkthroughs of setting up the design environment:
 
 * config:
   * choose device, target OS, chipset, memory allocation
-  * be sure to allocate enough memory in HAXM to run it! 
+  * be sure to allocate enough memory in HAXM to run it!
 
 * launch
   * from CL: `android avd`

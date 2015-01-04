@@ -134,7 +134,7 @@ An example project that resulted from my implementing the below steps can be fou
 * move stuff up/down
   * `Cmd-Shift-Up/Down` move selection up
 
-### tell me stuff you know intellijent jay!
+### tell me stuff you know intelligent jay!
 
 * `Ctrl-Shift P` show type of highlighted expression
 * `Ctrl-J` show API docs for selected Type
