@@ -84,7 +84,6 @@ An example project that resulted from my implementing the below steps can be fou
   scalacOptions in Test ++= Seq("-Yrangepos")
   // Read here for optional jars and dependencies:
   // http://etorreborre.github.io/specs2/guide/org.specs2.guide.Runners.html#Dependencies
-  ```
   resolvers ++= Seq("snapshots", "releases").map(Resolver.sonatypeRepo)
   ```
   * this will prompt you to re-import the project
