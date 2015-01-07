@@ -2,6 +2,7 @@
 
 ## TOC
 * [Scaloid](#scaloid)
+  * [Notes on Scaloid install](#scaloid_install)
 * [IDE & Build Tool](#ide)
 * [Android Tooling](#tooling)
 
@@ -20,6 +21,17 @@ It seems like the best platform to build object-functional programs on Android i
   * [hello world using gradle](https://github.com/pocorall/hello-scaloid-gradle)
   * [collection of demo projects](https://github.com/pocorall/scaloid-apidemos)
 
+* guides & tutorials
+  * scaloid-specific
+    * [jpres38 tutorial](https://github.com/JPrez38/Scala-Android-Tutorial)
+    * [gaston hillar tutorial -- part 1](http://www.drdobbs.com/mobile/developing-android-apps-with-scala-and-s/240161584
+    )
+    * [gaston hillar tutorial -- part 2](http://www.drdobbs.com/mobile/developing-android-apps-with-scala-and-s/240162204)
+  * scala & android in general (good tooling walk-through):
+    * [cake solutions tutorial](http://www.cakesolutions.net/teamblogs/scala-and-android)
+    * NOTE: not specifically about scaloid: about scala on android in general
+
+<a name="scaloid_install">
 ### notes on scaloid install
 
 #### command given on github to update android SDK is incomplete
@@ -57,16 +69,6 @@ It seems like the best platform to build object-functional programs on Android i
   scala.reflect.internal.MissingRequirementError: object scala in compiler mirror not found.
   at scala.reflect.internal.MissingRequirementError$.signal(MissingRequirementError.scala:17)
   ```
-
-* guides & tutorials
-  * scalon id-specific
-    * [jpres38 tutorial](https://github.com/JPrez38/Scala-Android-Tutorial)
-    * [gaston hillar tutorial -- part 1](http://www.drdobbs.com/mobile/developing-android-apps-with-scala-and-s/240161584
-    )
-    * [gaston hillar tutorial -- part 2](http://www.drdobbs.com/mobile/developing-android-apps-with-scala-and-s/240162204)
-  * scala & android in general (good tooling walk-through):
-    * [cake solutions tutorial](http://www.cakesolutions.net/teamblogs/scala-and-android)
-    * NOTE: not specifically about scaloid: about scala on android in general
 
 <a name="ide">
 ### IDE & Build tool
