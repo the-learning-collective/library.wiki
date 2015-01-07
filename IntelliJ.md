@@ -71,10 +71,27 @@ An example project that resulted from my implementing the below steps can be fou
 
 ### Run from a test suite
 
+#### Import test suite
+
 * add test suite dependency to `build.sbt` file
-  * eg: in bottom line, insert: `libraryDependencies += "org.scalatest" % "scalatest_2.11" % "2.2.1" % "test"`
+  * for standard scala test library, insert:
+  `libraryDependencies += "org.scalatest" % "scalatest_2.11" % "2.2.1" % "test"`
+  * for [specs2 library](http://etorreborre.github.io/specs2/)(recommended), insert:
+  ```
+  libraryDependencies ++= Seq(
+    "org.specs2" %% "specs2-core" % "2.4.15" % "test"
+  )
+  scalacOptions in Test ++= Seq("-Yrangepos")
+  // Read here for optional jars and dependencies:
+  // http://etorreborre.github.io/specs2/guide/org.specs2.guide.Runners.html#Dependencies
+  ```
+  resolvers ++= Seq("snapshots", "releases").map(Resolver.sonatypeRepo)
+  ```
   * this will prompt you to re-import the project
   * after you do: you should be able to click on `External Libraries` in the left-hand pane and see the test libraries
+
+#### Creating & running tests
+
 * create new test placing cursor in class you wish to test then either:
   * pressing `Cmd-Shift-T`
   * selecting `Navigate/Test` from the menu
