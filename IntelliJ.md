@@ -135,6 +135,7 @@ An example project that resulted from my implementing the below steps can be fou
 
 * selection
   * `Cmd-D` duplicate selection
+  * `Ctrl-G` add next occurrence to selection
   * `Cmd-Alt-Shift-J` select all occurences (& create multiple cursors)
   * `Ctrl-Ctrl <up,down>` enter multiple cursor mode
   * `Cmd-Alt-I` auto-correct indentation of selection
