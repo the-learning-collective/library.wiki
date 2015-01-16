@@ -18,6 +18,8 @@ Books, articles, etc. that help us with the learnzzz...
 * [node.js](http://nodejs.org/api/)
   * [Node Jitsu](http://docs.nodejitsu.com/)
   * [Stream Handbook](https://github.com/substack/stream-handbook)
+  * [Full Streams Ahead](http://dry.ly/full-streams-ahead)
+
 
 ## Functional Programming
 * [Functional Programming in Javascript](http://it-ebooks.info/book/2573/)
