@@ -34,6 +34,13 @@ Books, articles, etc. that help us with the learnzzz...
 * [Programming Languages: Application and Interpretation](http://mitpress.mit.edu/sicp/full-text/book/book.html)
 * [Modern Compiler Design in ML](http://www.cs.princeton.edu/~appel/modern/ml/)
 
+## R
+* [Resources to Help your learn R (UCLA)](http://www.ats.ucla.edu/stat/r/)
+* [R Wikibooks](http://en.wikibooks.org/wiki/R_Programming)
+* [R Study Group (upenn)](http://www.ling.upenn.edu/~joseff/rstudy/)
+* [R by example](http://www.mayin.org/ajayshah/KB/R/index.html)
+* [info on plots](http://cran.r-project.org/doc/contrib/Rossiter-RIntro-ITC.pdf)
+
 ## Framework Homepages
 Links to come...
 * Express.js
