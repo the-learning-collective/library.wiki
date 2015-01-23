@@ -35,7 +35,7 @@ Books, articles, etc. that help us with the learnzzz...
 * [Modern Compiler Design in ML](http://www.cs.princeton.edu/~appel/modern/ml/)
 
 ## R
-* [Resources to Help your learn R (UCLA)](http://www.ats.ucla.edu/stat/r/)
+* [Resources to Help you learn R (UCLA)](http://www.ats.ucla.edu/stat/r/)
 * [R Wikibooks](http://en.wikibooks.org/wiki/R_Programming)
 * [R Study Group (upenn)](http://www.ling.upenn.edu/~joseff/rstudy/)
 * [R by example](http://www.mayin.org/ajayshah/KB/R/index.html)
