@@ -22,7 +22,7 @@ Books, articles, etc. that help us with the learnzzz...
 * express.js
   * [good tutorial on express app that serves html to jade templates](http://cwbuecheler.com/web/tutorials/2013/node-express-mongo/)
   * [good tutorial on express app that only serves json](http://webapplog.com/express-js-4-node-js-and-mongodb-rest-api-tutorial/)
-  * [nodeschool module on express](https://github.com/azat-co/expressworks)(haven't tried but nodeschool is generally great
+  * [nodeschool module on express](https://github.com/azat-co/expressworks) (haven't tried but nodeschool is generally great)
 
 
 ## Functional Programming
